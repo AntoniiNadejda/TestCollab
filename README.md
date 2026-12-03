@@ -1,6 +1,5 @@
 # TestCollab
-
-Acesta este un proiect de test pentru a exersa colaborarea in Git.
+Proiectul nostru este dedicat invatarii si practicarii comenzilor Git.
 
 Proiectul este realizat prin colaborare folosind GitHub
 
