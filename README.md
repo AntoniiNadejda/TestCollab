@@ -1,6 +1,6 @@
 # TestCollab
 
-Proiectul nostru este dedicat dezvoltarii abilitatilor de programare.
+Proiectul nostru este dedicat dezvoltarii abilitatilor de programare si invatarii comenzilor Git.
 
 Proiectul este realizat prin colaborare folosind GitHub
 
