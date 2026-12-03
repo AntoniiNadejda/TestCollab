@@ -1,0 +1,3 @@
+Proiect: TestCollab
+Membri: Elev A si Elev B
+Scop: Exersarea comenzilor Git.
