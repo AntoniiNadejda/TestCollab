@@ -1,6 +1,6 @@
 # TestCollab
 
-Acesta este un proiect de test pentru a exersa colaborarea in Git.
+Proiectul nostru este dedicat dezvoltarii abilitatilor de programare.
 
 Proiectul este realizat prin colaborare folosind GitHub
 
